@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+:root {
+  --primary-color: white;
+  --secindary-color: deepskyblue;
+}
+.f-cen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.f-cen1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.f-evn {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.f-eve2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.f-evn1 {
+  width: 100%;
+  min-height: 80vh;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.f-bet {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.f-ard {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.w-300 {
+  width: 300px;
+}
+.w-300 {
+  width: 300px;
+}
+.p8 {
+  padding: 8px;
+}
+.p12 {
+  padding: 12px;
+}
+.p16 {
+  padding: 16px;
+}
+.p24 {
+  padding: 24px;
+}
+.p32 {
+  padding: 32px;
+}
+.p50 {
+  padding: 50px;
+}
+
+.m8 {
+  margin: 8px;
+}
+.m12 {
+  margin: 12px;
+}
+.m16 {
+  margin: 16px;
+}
+.m24 {
+  margin: 24px;
+}
+.m32 {
+  margin: 32px;
+}
+.m50 {
+  margin: 50px;
+}
+
+.r8 {
+  border-radius: 8px;
+}
+.r12 {
+  border-radius: 12px;
+}
+.r16 {
+  border-radius: 16px;
+}
+.r24 {
+  border-radius: 24x;
+}
+.r32 {
+  border-radius: 32x;
+}
+.r50 {
+  border-radius: 50px;
+}
+
+.g8 {
+  gap: 8px;
+}
+.g12 {
+  gap: 12px;
+}
+.g16 {
+  gap: 16px;
+}
+.g24 {
+  gap: 24px;
+}
+.g32 {
+  gap: 32px;
+}
+.g50 {
+  gap: 50px;
+}
+
+.bg-white {
+  background-color: #fff;
+}
+.bg-black {
+  background-color: #000;
+}
+.bg-primary {
+  background-color: var(--primary-color);
+}
+.bg-secondary {
+  background-color: var(--secindary-color);
+}
+
+.txt-100 {
+  font-weight: 100;
+}
+.txt-400 {
+  font-weight: 400;
+}
+
+.txt-600 {
+  font-weight: 600;
+}
+.txt-900 {
+  font-weight: 900;
+}
+
+.txt-1 {
+  font-family: 1em;
+}
+.txt-2 {
+  font-family: 2em;
+}
+.txt-3 {
+  font-family: 3em;
+}
+.txt-4 {
+  font-family: 4em;
+}
+.txt-5 {
+  font-family: 5em;
+}
+.txt-al {
+  text-align: center;
+}
+
+.border {
+  border: 1px solid #000;
+}
+.border-2 {
+  border: 2px solid deepskyblue;
+}
+.txt-f {
+  font-size: 16px;
+}
+
+.txt-white {
+  color: #fff;
+}
+.txt-primary {
+  color: white;
+}
+.txt-r {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.txt-secondary {
+  color: deepskyblue;
+}
+.txt-blue {
+  color: blue;
+}
+.txt-primary {
+  color: var(--primary-color);
+}
+.txt-secondary {
+  color: var(--secindary-color);
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+.bg-top {
+  background-position: top;
+}
+.bg-right {
+  background-position: right;
+}
+.bg-left {
+  background-position: left;
+}
+.bg-center {
+  background-position: center;
+}
+.bg-bottom {
+  background-position: bottom;
+}
+
+.bg-45 {
+  background: linear-gradient(
+    45deg,
+    var(--primary-color),
+    var(--secindary-color)
+  );
+}
+.bg-90 {
+  background: linear-gradient(
+    90deg,
+    var(--primary-color),
+    var(--secindary-color)
+  );
+}
+.bg-180 {
+  background: linear-gradient(
+    180deg,
+    var(--primary-color),
+    var(--secindary-color)
+  );
+}
+.bg-270 {
+  background: linear-gradient(
+    270deg,
+    var(--primary-color),
+    var(--secindary-color)
+  );
+}
+
+.container3 {
+  width: 100%;
+  padding: 10px 35px;
+  background-color: black;
+}
+.container {
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.W-300 {
+  width: 300%;
+}
+.W-100 {
+  width: 100%;
+}
+.W-70 {
+  width: 70%;
+}
+
+.h-100 {
+  height: 100vh;
+}
+.h-30 {
+  height: 30vh;
+}
+
+.txt-decor-none {
+  text-decoration: none;
+}
+
+.btn {
+  padding: 8px 12px;
+  /* background-color: var(--primary-color); */
+  color: var(--secindary-color);
+  border: 2px solid var(--secindary-color);
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  outline: none;
+  user-select: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--secindary-color);
+  color: var(--primary-color);
+  border-top-color: var(--primary-color);
+}
+
+.btn:active {
+  background-color: var(--secindary-color);
+  color: var(--primary-color);
+  border-top-color: var(--primary-color);
+}
+.txt-center {
+  text-align: center;
+}
+.txt-center {
+  text-align: center;
+}
+.txt-center {
+  text-align: center;
+}
+.border{
+    border: 2px solid deepskyblue;
+}

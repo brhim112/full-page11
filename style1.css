@@ -1,0 +1,71 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+
+header nav a:hover {
+  background-color: blue;
+  border-radius: 6px;
+  padding: 4px;
+  margin: 4px;
+}
+header img {
+  width: 50px;
+  border-radius: 4px;
+  border: solid 1px #fff;
+}
+
+.products {
+  width: 100%;
+  min-height: 80vh;
+  padding: 35px;
+  gap: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.box {
+  background-image: url(fhoto/uhTbWNrRQVwmhvYVDKUF8i.jpg);
+  min-height: 100vh;
+}
+.box1 {
+  background-image: url(fhoto/H12Black_PDP_VideoIntro-Module-1.png);
+  min-height: 40vh;
+}
+.box2 {
+  background-image: url(fhoto/accessories.jpg);
+  min-height: 40vh;
+}
+
+.products .card {
+  width: 300px;
+  padding: 10px 10px;
+  border: 2px solid deepskyblue;
+  border-radius: 20px;
+  background-color: black;
+  box-shadow: 10px #fff;
+}
+
+.products1 {
+  min-height: 80vh;
+}
+
+.products1 .card1 {
+  width: 300px;
+  padding: 10px 10px;
+
+  transition: ease 0.3s;
+}
+
+
+footer {
+  height: 5vh;
+  border-top: #fff solid 2px;
+}
+
+.hero h1 {
+  -webkit-text-stroke: 1px #fff;
+}
